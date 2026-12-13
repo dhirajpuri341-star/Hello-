@@ -14,7 +14,7 @@ How to Run it:
 
 Data: project idea got from Nepal Water Conservation Foundation and BioOne Digital Library journal from 2023 on drying springs
       Technologies used: Claude AI, Chatgpt, Deepseek,
-  https://bioone.org/journals/mountain-research-and-development/volume-43/issue-4/mrd.2023.00007/Drying-of-Springs-in-the-Himalayan-Region-of-Nepal/10.1659/mrd.2023.00007.full
+  https://bioone.org/journals/mountain-research-and-development/volume-43/issue-4/mrd.2023.00007/Drying-of-Springs-in-the-Himalayan-Region-of-Nepal/10.1659/mrd.2023.00007.full , https://thewaterchannel.tv/thewaterblog/drying-mountain-springs-in-nepal/
   
       
       
